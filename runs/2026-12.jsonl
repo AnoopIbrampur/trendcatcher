@@ -1,0 +1,2 @@
+{"id": "e37f107612414eb38acccb0a2ec58155", "source": "google_trends", "started_at": "2026-12-01T02:12:44+00:00", "status": "ok", "n_items": 515, "message": ""}
+{"id": "88ffe03a65ad49a09cdf711020f07144", "source": "reddit", "started_at": "2026-12-01T02:13:12+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
