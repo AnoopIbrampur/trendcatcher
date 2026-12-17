@@ -78,3 +78,7 @@
 {"id": "28c5986b1478402399d2b38a0046cd98", "source": "reddit", "started_at": "2026-12-16T06:36:32+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
 {"id": "973e8a6ae4f24a70a07b580d1446186e", "source": "google_trends", "started_at": "2026-12-16T17:58:53+00:00", "status": "ok", "n_items": 500, "message": ""}
 {"id": "ea3db4bca0d6411abcc10eac9111908e", "source": "reddit", "started_at": "2026-12-16T17:59:24+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
+{"id": "e7ff20b47fa3448bbe2c255861600d12", "source": "tiktok", "started_at": "2026-12-17T00:08:23+00:00", "status": "ok", "n_items": 191, "message": ""}
+{"id": "b31eacd502774ade8b594855475f2b63", "source": "google_trends", "started_at": "2026-12-17T00:09:27+00:00", "status": "ok", "n_items": 484, "message": ""}
+{"id": "47fba9180282412985fbbbb4eee3c7da", "source": "youtube", "started_at": "2026-12-17T00:09:58+00:00", "status": "skipped", "n_items": 0, "message": "YOUTUBE_API_KEY not set"}
+{"id": "cc6e045735f5470e99d1b48a36230699", "source": "reddit", "started_at": "2026-12-17T00:09:58+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
