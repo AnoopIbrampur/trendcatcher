@@ -142,3 +142,5 @@
 {"id": "944f3c9361f04b93ba16bfff1a50080c", "source": "reddit", "started_at": "2026-12-21T19:01:46+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
 {"id": "7453c57f874d4a5daaf209cba40ca57e", "source": "google_trends", "started_at": "2026-12-22T01:28:42+00:00", "status": "ok", "n_items": 517, "message": ""}
 {"id": "437ed41f3b3841b7a4281621dd476408", "source": "reddit", "started_at": "2026-12-22T01:29:11+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
+{"id": "48207fba92104e64a1e87ad7a6b62697", "source": "google_trends", "started_at": "2026-12-22T08:57:59+00:00", "status": "ok", "n_items": 505, "message": ""}
+{"id": "12ea1c037f674907946c2476440dd863", "source": "reddit", "started_at": "2026-12-22T08:58:29+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
