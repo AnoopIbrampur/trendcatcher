@@ -166,3 +166,5 @@
 {"id": "ee2e1bdad37e4303bebc5ed02ec16665", "source": "google_trends", "started_at": "2026-12-24T18:48:43+00:00", "status": "ok", "n_items": 511, "message": ""}
 {"id": "1e1467e6966147149d59b18779f73972", "source": "youtube", "started_at": "2026-12-24T18:49:11+00:00", "status": "skipped", "n_items": 0, "message": "YOUTUBE_API_KEY not set"}
 {"id": "97752b56ea9c4f22a95e46844dbbfb7f", "source": "reddit", "started_at": "2026-12-24T18:49:11+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
+{"id": "12b228981c3740fa9554a756d0200fe3", "source": "google_trends", "started_at": "2026-12-24T23:28:50+00:00", "status": "ok", "n_items": 521, "message": ""}
+{"id": "7ed3e15bf8564291b475f075790f6478", "source": "reddit", "started_at": "2026-12-24T23:29:20+00:00", "status": "skipped", "n_items": 0, "message": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set"}
